@@ -4,7 +4,7 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 
 Student Details
 
-- Student Name:Aditi Sanjay Barkale 
+- Student Name:Aditi Santaji Barkale 
 - Roll Number: 61
 - Course Name: Programming Through Problem Solving (PPS)
 - Branch: Computer Science and Engineering (CSE)
